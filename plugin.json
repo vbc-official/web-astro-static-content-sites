@@ -1,0 +1,17 @@
+{
+  "name": "web-astro-static-content-sites",
+  "displayName": "High-Performance Content Sites with Astro Islands Architecture (Website Nội dung Hiệu năng Cao với Kiến trúc Astro Islands)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-astro-static-content-sites",
+  "homepage": "https://github.com/vbc-official",
+  "description": "High-Performance Content Sites with Astro Islands Architecture | Website Nội dung Hiệu năng Cao với Kiến trúc Astro Islands - Xây dựng website tài liệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-astro-static-content-sites (Website Nội dung Hiệu năng Cao với Kiến trúc Astro Islands) to my current task",
+    "Validate inputs and checklist for web-astro-static-content-sites"
+  ]
+}
